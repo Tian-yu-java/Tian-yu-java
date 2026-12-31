@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1500&color=388BFD&center=true&vCenter=true&width=600&lines=Tian+Yu;Under+the+stars" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1500&color=388BFD&center=true&vCenter=true&width=600&lines=Tian+Yu;Welcome+everyone" />
 </p>
 <p><img src="./assets/starlake.webp" width="100%" alt="Tian Yu · 银河映在湖面上，橘猫坐在提灯旁仰望星空。"></p>
 
