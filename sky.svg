@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 164" width="900" height="164" role="img" aria-labelledby="title desc">
+  <title id="title">Tian Yu · Welcome, everyone.</title>
+  <desc id="desc">小橘猫坐在月牙上，望向一颗带光环的蓝色行星。</desc>
+  <style>
+    .ink{fill:#203959}
+    .small{fill:#526b85}
+    .wire{stroke:#8faacc}
+    .dot{fill:#648cb6}
+    .warm{fill:#e9a33b}
+    .greeting{font:19px 'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .name{font:bold 72px Georgia,'Times New Roman',serif;letter-spacing:-2px}
+    @media (prefers-color-scheme:dark){
+      .ink{fill:#eef3ff}
+      .small{fill:#b4cbe5}
+      .wire{stroke:#597899}
+      .dot{fill:#93b9e8}
+      .warm{fill:#fbc96a}
+    }
+    @media(max-width:520px){
+      .greeting{font-size:23px}
+      .name{font-size:76px}
+    }
+    @media(prefers-reduced-motion:no-preference){
+      .slow{animation:sparkle 4.1s ease-in-out infinite}
+      .fast{animation:sparkle 3s ease-in-out -1.4s infinite}
+      .planet{animation:float 8s ease-in-out infinite}
+      .trail{stroke-dasharray:1 4;animation:drift 24s linear infinite}
+      .type{animation:reveal 2.15s steps(18,end) .2s both}
+      @keyframes sparkle{0%,100%{opacity:.94}50%{opacity:.3}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+      @keyframes drift{to{stroke-dashoffset:-60}}
+      @keyframes reveal{from{clip-path:inset(0 100% 0 0) fill-box}to{clip-path:inset(0 0 0 0) fill-box}}
+    }
+  </style>
+  <defs>
+    <path id="spark" d="M0-10C1.2-2.1 2-1.1 9 0 2 1.1 1.2 2.1 0 10-1.2 2.1-2 1.1-9 0-2-1.1-1.2-2.1 0-10Z"/>
+    <linearGradient id="moon" x1=".3" x2=".8" y1="0" y2="1">
+      <stop stop-color="#fff1b7"/><stop offset="1" stop-color="#f4bf5d"/>
+    </linearGradient>
+    <linearGradient id="blue" x1=".18" x2=".78" y1="0" y2="1">
+      <stop stop-color="#bbdef8"/><stop offset=".55" stop-color="#789ecb"/><stop offset="1" stop-color="#3e619c"/>
+    </linearGradient>
+    <clipPath id="globe"><circle r="34"/></clipPath>
+  </defs>
+  <g fill="none" class="wire" stroke-width="1.2" stroke-linecap="round">
+    <path opacity=".65" d="M17 113l46-27 32 18M184 71l35-23 29 18 31-32M608 95l27-27 25 18 28-23 37 5M787 72l24-23 28 9 45-29"/>
+    <path class="trail" stroke-dasharray="1 4" d="M0 54C48 18 98 31 156 78S239 137 292 118M614 49C680 11 738 53 779 91S854 146 900 100"/>
+  </g>
+  <g class="dot">
+    <circle cx="17" cy="113" r="2.7"/><circle cx="63" cy="86" r="2.7"/><circle cx="95" cy="104" r="2"/>
+    <circle cx="184" cy="71" r="2"/><circle cx="248" cy="66" r="3"/><circle cx="279" cy="34" r="2.5"/>
+    <circle cx="608" cy="95" r="2"/><circle cx="635" cy="68" r="3.5"/><circle cx="660" cy="86" r="2.5"/>
+    <circle cx="725" cy="68" r="2"/><circle cx="811" cy="49" r="3"/><circle cx="839" cy="58" r="2.5"/>
+    <circle cx="884" cy="29" r="2.7"/><circle cx="270" cy="134" r="1.7"/><circle cx="847" cy="89" r="2.2"/>
+    <circle cx="72" cy="131" r="1.8"/><circle cx="702" cy="134" r="1.7"/><circle cx="599" cy="132" r="1.65"/>
+    <circle cx="298" cy="65" r="1.6"/><circle cx="196" cy="22" r="1.6"/><circle cx="101" cy="14" r="1.5"/>
+    <circle cx="761" cy="17" r="1.5"/><circle cx="618" cy="25" r="1.6"/><circle cx="305" cy="142" r="1.6"/>
+  </g>
+  <g class="warm slow">
+    <use xlink:href="#spark" transform="translate(32 65) scale(.75)"/>
+    <use xlink:href="#spark" transform="translate(219 48) scale(1.12)"/>
+    <use xlink:href="#spark" transform="translate(623 123) scale(.83)"/>
+    <use xlink:href="#spark" transform="translate(874 87)"/>
+  </g>
+  <g class="fast">
+    <g class="warm"><use xlink:href="#spark" transform="translate(688 63) scale(.95)"/><use xlink:href="#spark" transform="translate(212 129) scale(.55)"/></g>
+    <g class="dot"><use xlink:href="#spark" transform="translate(86 57) scale(.68)"/><use xlink:href="#spark" transform="translate(281 98) scale(.65)"/>
+      <use xlink:href="#spark" transform="translate(823 126) scale(.65)"/><use xlink:href="#spark" transform="translate(799 23) scale(.57)"/>
+    </g>
+  </g>
+  <!-- Crescent and little tabby -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#moon)" stroke="#ce8d38" stroke-width="1.7" d="M155 27c-22 11-32 32-21 55s35 29 58 15c-12 28-50 35-72 10-25-27-8-76 35-80Z"/>
+    <path d="M139 35q-29 19-21 48" stroke="#fff8cf" stroke-width="2.7" fill="none"/>
+    <g stroke="#855035" stroke-width="1.9">
+      <path d="M161 97q-6-13-15-4c-7 8 5 19 1 30-2 6-9 6-9 11 0 6 10 4 15-3 9-14-6-32 8-28" fill="#e49446"/>
+      <path d="M148 113l6-2m-6 11 7 1m-13 6 4 7" fill="none" stroke="#b56834" stroke-width="3"/>
+      <path d="M152 103c-5-7 0-21 6-29l16-2q5 9 3 19l4 7q-4 5-14 6c-7 1-12 1-15-1Z" fill="#f4ac5b"/>
+      <path d="M175 74q-6 2-3 13l2 13 5-2-3-8Z" fill="#ffedcc" stroke="none"/>
+      <path d="M155 83l7 2m-9 4 5 1" stroke="#cc7438" stroke-width="2.8"/>
+      <path d="M151 62l1-14 10 7q5-2 10-1l8-7 1 14c8 16-12 22-24 16q-9-5-6-15Z" fill="#f9b259"/>
+      <path d="M153 53l1 7 5-4zm25-1-4 4 5 3Z" stroke="none" fill="#d87c52"/>
+      <path stroke="none" d="M166 76c3-1 5-6 7-7 3-2 7 0 9-1-1 6-8 10-16 8Z" fill="#fff0d2"/>
+      <path d="M161 56l2 4m4-4 1 3" stroke="#c77537" stroke-width="2.4"/>
+      <path d="M173 64v2m8-1v1" stroke-width="2.7" stroke="#452f30"/>
+      <path d="M177 68l1 1 1-1" stroke-width="1.3"/>
+    </g>
+    <path d="M155 77q9 6 20 1" stroke="#385785" stroke-width="4" fill="none"/>
+    <path d="M158 80q-10 6-18-1l5 6-4 4q9 1 19-8Z" fill="#5486bb" stroke="#385785" stroke-width="1.2"/>
+  </g>
+  <!-- Tilted rings -->
+  <g transform="translate(756 85) rotate(-23)">
+    <g class="planet">
+      <ellipse rx="65" ry="13" fill="none" stroke="#dfac58" stroke-width="2.7"/>
+      <circle r="34" fill="url(#blue)" stroke="#4a729f" stroke-width="1.7"/>
+      <g clip-path="url(#globe)" fill="none">
+        <path d="M-40-20Q4-9 44-21M-45 18Q4 32 45 17" stroke="#eff8ff" stroke-width="5" opacity=".35"/>
+        <path d="M-40-7Q12 3 38-6M-40 15Q0 29 43 12" stroke="#4f76ac" stroke-width="3" opacity=".5"/>
+        <path d="M-42-24Q0-14 42-25M-44 0Q0 9 42-2" stroke="#e5f5ff" stroke-width="1.5" opacity=".7"/>
+      </g>
+      <path d="M-65 0A65 13 0 0 0 65 0" stroke="#ffdd93" stroke-width="5" fill="none"/>
+      <path d="M-65 0A65 13 0 0 0 65 0" stroke="#b57c35" stroke-width="1.1" fill="none" transform="translate(0 2.2)"/>
+      <circle cx="52" cy="-21" r="4.8" fill="#f6c66e" stroke="#ca9044" stroke-width="1.2"/>
+    </g>
+  </g>
+  <text x="450" y="93" text-anchor="middle" textLength="260" lengthAdjust="spacingAndGlyphs" class="name ink">Tian Yu</text>
+  <use xlink:href="#spark" transform="translate(565 32) scale(1.3)" class="warm"/>
+  <g class="type">
+    <text x="450" y="134" text-anchor="middle" class="small greeting">Welcome, everyone.</text>
+  </g>
+</svg>
