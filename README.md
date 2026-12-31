@@ -27,3 +27,28 @@
 最后换用请求 ID `B`，检查系统会不会把新调用误判成重试。
 
 </details>
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Languages-388BFD" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frameworks-388BFD" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=spring,fastapi" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Database-388BFD" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=mysql,redis,sqlite" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tools-388BFD" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=idea,pycharm,vscode,git,github,postman,maven,linux" />
+</p>
