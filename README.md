@@ -7,6 +7,7 @@
   <a href="#tech-stack"><strong>技术栈</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Tian-yu-java?tab=repositories">仓库 ↗</a> &nbsp; · &nbsp;
   <a href="https://space.bilibili.com/1178074070">Bilibili ↗</a>
+  <a href="https://www-user.feishu.cn/invitation/page/add_contact/?token=29fu9a05-c0cc-42b7-8c4b-6c18c2a0dea6&amp;unique_id=aKfxGyOFSAScZUqrYqy10A==">飞书 ↗</a>
 </p>
 
 ## Projects
